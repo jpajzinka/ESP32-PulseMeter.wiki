@@ -19,3 +19,5 @@ For PCF8583 you can try [hardware debuncing](https://circuitdigest.com/electroni
 For ULP based solution I solved in through tweaking the ULP code.
 
 # ThingsBoard
+
+ThingsBoard tips and trick are documented on following [page](https://github.com/jpajzinka/ESP32-PulseMeter/wiki/ThingsBoard).
