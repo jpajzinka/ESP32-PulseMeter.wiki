@@ -1,6 +1,14 @@
 Welcome to the ESP32-PulseMeter wiki!
 
 I'll try to present here several trick and secrets around catching the pulses, even though it may look like very trivial topic.
+
+
+# ESP32
+
+Temporary ugly picture of solution ...
+
+![20220928_193051](https://user-images.githubusercontent.com/64070629/192852052-f79ae1ee-bc62-4a8f-85d2-ba9766e05297.jpg)
+
  
 # Battery optimization
 
