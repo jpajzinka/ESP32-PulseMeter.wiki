@@ -7,7 +7,8 @@ I'll try to present here several trick and secrets around catching the pulses, e
 
 Temporary ugly picture of solution ...
 
-![20220928_193051](https://user-images.githubusercontent.com/64070629/192852052-f79ae1ee-bc62-4a8f-85d2-ba9766e05297.jpg)
+![20220928_193051](https://user-images.githubusercontent.com/64070629/192852251-de193ee2-ffe3-4c49-9e45-9cd32bb2e2ca.jpg)
+
 
  
 # Battery optimization
