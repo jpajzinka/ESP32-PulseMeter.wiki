@@ -12,3 +12,17 @@ To get most of any IOT, "home automation" or what ever server, you need at leas 
 The ESP client is created to send "loadprofile" data (even though it is without timestamp, so not exactly 15-minutes aligned). The ThingsBoard folder contain definition of rule which can be used to calculate "Cumulative" values. The picture below shows rule design.
 
 ![image](https://user-images.githubusercontent.com/64070629/192147149-9dc89e48-e174-48a2-b137-b0d7a8795aa6.png)
+
+# Dashboards
+
+I am putting here temporarily few screenshots - just to prove that I have a working solution ;)
+
+![image](https://user-images.githubusercontent.com/64070629/192850784-114840fa-6bae-4de0-9565-3a8687e45daf.png)
+
+![image](https://user-images.githubusercontent.com/64070629/192850873-f42c6942-36b3-4b68-9987-9efffc5eb3fd.png)
+
+## Temperature sensors
+On top of water and gas metering, I have several temperature sensors installed.
+
+![image](https://user-images.githubusercontent.com/64070629/192851039-2071abc0-bf39-48df-acc4-d2c4be1f07f9.png)
+
