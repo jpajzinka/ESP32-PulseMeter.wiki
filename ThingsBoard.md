@@ -6,6 +6,10 @@ After brief research I decided to collect data in ThingsBoard IOT platform. Ther
 
 To get most of any IOT, "home automation" or what ever server, you need at leas a public IP address through which you can connect your local ESPs with world and which enables you access to the platform from public internet. As a "cheapest" (free) way how to achive it I've deployed the ThingsBoard into free-tier AWS EC2 instance. This is a [guide](https://thingsboard.io/docs/user-guide/install/aws/) how to do it.
 
+In summary you will need following key services:
+* EC2 instance
+* Elastic IP address (static IP)
+
 
 # Rule for cumulative values calculation
 
