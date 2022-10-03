@@ -1,6 +1,6 @@
 Here I'll document knowledge around ThingsBoard deployment and configuration.
 
-After brief research I decided to collect data in ThingsBoard IOT platform. There were several aspects which I briefly evaluated, and I like ThingsBoard mostly because it has free-community edition, decent documentation and because of simplicity.
+After brief research I decided to collect data in ThingsBoard IOT platform. There were several aspects which I evaluated, and I like ThingsBoard mostly because it has free-community edition, decent documentation and because of simplicity.
 
 # AWS ThingsBoard deployment
 
