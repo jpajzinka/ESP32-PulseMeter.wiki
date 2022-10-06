@@ -5,7 +5,7 @@ I'll try to present here several trick and secrets around catching the pulses, e
 
 # ESP32
 
-Right now I am using following dev. board "LoLin 32 ESP-WROOM-32 2.4GHz Dual-Mode WiFi+Bluetooth", mostly because ESP32 is annoying to solder, and this board is most optimal from power consumption aspect.
+Right now I am using following dev. board "LoLin 32 ESP-WROOM-32 2.4GHz Dual-Mode WiFi+Bluetooth", mostly because ESP32 is annoying to solder, and this board seems to be the most optimal from power consumption aspect.
 
 
 ![](https://github.com/jpajzinka/ESP32-PulseMeter/blob/main/images/fritzing_img.png)
