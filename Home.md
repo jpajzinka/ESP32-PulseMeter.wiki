@@ -18,6 +18,13 @@ Temporary ugly picture of solution ...
  
 # Battery optimization
 
+For battery monitoring I tested 3 ways how to measure the voltage, 1st just on code start, 2nd on he begining of "client" method and 3rd just after 300ms sleep. This is the result: 
+
+![image](https://user-images.githubusercontent.com/64070629/197610418-79c8bdff-459f-4e94-a5af-60281bd9e6c9.png)
+
+So apearently 1st place is the best way to go
+
+![image](https://user-images.githubusercontent.com/64070629/197610456-4bcc12a1-595a-4a0f-9003-f0841e135398.png)
 
 
 
