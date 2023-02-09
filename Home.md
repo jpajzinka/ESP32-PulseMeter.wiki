@@ -10,9 +10,11 @@ Right now I am using following dev. board "LoLin 32 ESP-WROOM-32 2.4GHz Dual-Mod
 
 ![](https://github.com/jpajzinka/ESP32-PulseMeter/blob/main/images/fritzing_img.png)
 
-Temporary ugly picture of solution ...
 
-![20220928_193051](https://user-images.githubusercontent.com/64070629/192852251-de193ee2-ffe3-4c49-9e45-9cd32bb2e2ca.jpg)
+Cleaner ESP32 solution 
+
+![20230131_165329](https://user-images.githubusercontent.com/64070629/217818452-098580ed-2dda-4baa-848b-cb1589971344.jpg)
+
 
 
  
